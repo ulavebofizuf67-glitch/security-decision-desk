@@ -2,7 +2,17 @@
 
 **Автономная платформа поддержки управленческих решений руководителя информационной безопасности (CISO).**
 
-`v1.19.0 Preview` · `Offline-first` · `AI-assisted development` · `Active development`
+`v1.21.0 Desktop` · `macOS Apple Silicon` · `Offline-first` · `AI-assisted development`
+
+## Скачать приложение
+
+**[Security Decision Desk v1.21.0 — установочный DMG](https://github.com/ulavebofizuf67-glitch/security-decision-desk/releases/download/v1.21.0/Security-Decision-Desk_1.21.0_aarch64.dmg)** · macOS 13+, Apple Silicon (ARM64), 4,42 МБ.
+
+- [Руководство пользователя (PDF, 51 страница)](https://github.com/ulavebofizuf67-glitch/security-decision-desk/releases/download/v1.21.0/SDD_v1.21.0_User_Guide_macOS.pdf)
+- [Быстрый старт](https://github.com/ulavebofizuf67-glitch/security-decision-desk/releases/download/v1.21.0/QUICK_START_RU.txt) · [История версий](https://github.com/ulavebofizuf67-glitch/security-decision-desk/releases/download/v1.21.0/CHANGELOG.md) · [Контрольные суммы SHA-256](https://github.com/ulavebofizuf67-glitch/security-decision-desk/releases/download/v1.21.0/SHA256SUMS.txt)
+- [Страница выпуска и все материалы](https://github.com/ulavebofizuf67-glitch/security-decision-desk/releases/tag/v1.21.0)
+
+Для обычного запуска не нужны браузер, терминал и локальный сервер. Сборка опубликована как предварительная (pre-release): подпись Developer ID и нотарификация Apple не подтверждены; не отключайте Gatekeeper.
 
 ## О проекте
 
@@ -36,13 +46,13 @@ Security Decision Desk — авторский проект, ориентиров
 
 ## Статус проекта
 
-На 14 декабря 2026 года: приняты 16 из 16 пакетов направлений, завершена интегральная приёмка Preview. Основной пользовательский сценарий проверен на macOS в Safari; запуск также проверен в Яндекс Браузере. Проверены создание решения, оценка риска, обоснование, PDF, финансовые показатели, экспорт и восстановление. Перезапуск локального сервера и работа без интернета подтверждены при ручной проверке.
+На 22 декабря 2026 года: реализованы и приняты 16 из 16 пакетов направлений. v1.21.0 — рабочая настольная редакция на Tauri 2. На MacBook M2 проверены установка, запуск, создание профиля и записей, экспорт и восстановление JSON, формирование PDF и сохранение данных после перезапуска.
 
-Стабильный релиз ещё не выпущен. В плане — модернизация интерфейса и расширение автоматизации заполнения полей.
+Отдельная проверка работы при отключённом Wi-Fi, установки на другом Mac и перезагрузки компьютера не завершена; коммерческий стабильный релиз ещё не заявлен. Приложение не шифрует дополнительно локальную базу или JSON. Интерфейс обновлён в стиле Executive Intelligence.
 
-## Демонстрация текущего Preview
+## Демонстрационные изображения предыдущей версии
 
-Все примеры ниже относятся к вымышленному предприятию «Тестовая компания». Финансовые суммы и оценки риска — учебные исходные данные, а не показатели реальной организации. Скриншоты сделаны при ручном тестировании текущего интерфейса; удалена только панель браузера.
+Все примеры ниже относятся к вымышленному предприятию «Тестовая компания». Финансовые суммы и оценки риска — учебные исходные данные, а не показатели реальной организации. Скриншоты относятся к предыдущей браузерной редакции; актуальные экраны и пошаговые пояснения приведены в руководстве v1.21.0.
 
 ### Сводка CISO
 
@@ -72,10 +82,10 @@ Security Decision Desk — авторский проект, ориентиров
 
 Алексей Шмелёв — автор концепции, функциональных требований и методологии, организация разработки с применением ИИ-инструментов, сценарии тестирования и приёмка результатов.
 
-Этот публичный репозиторий предназначен для демонстрации проекта как профессионального портфолио. Исходный код и исполняемая сборка пока не опубликованы. Приложение не является сертифицированным средством защиты информации и не заменяет профессиональную правовую или регуляторную оценку.
+Этот публичный репозиторий предназначен для демонстрации проекта как профессионального портфолио. Установочный DMG и руководство доступны на странице релиза; исходный код приложения и внутренние технические материалы не публикуются. Приложение не является сертифицированным средством защиты информации и не заменяет профессиональную правовую или регуляторную оценку.
 
 ---
 
 ### English summary
 
-Security Decision Desk is an offline-first CISO decision-support project with a Russian-language interface. It integrates security decision workflows, risk assessment, regulatory applicability, financial estimates, management reports and local backup/restore. The current version is v1.19.0 Preview. This repository presents the product concept, architecture, project ownership and validation approach; source code and executable builds are not distributed here at this stage.
+Security Decision Desk is an offline-first CISO decision-support project with a Russian-language interface. It integrates security decision workflows, risk assessment, regulatory applicability, financial estimates, management reports and local backup/restore. The current version is v1.21.0 Desktop for macOS Apple Silicon. The installer and user guide are available as a preliminary public release; Developer ID signing and notarization are not confirmed. Application source code and internal development materials remain private.
